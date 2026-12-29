@@ -1,29 +1,39 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-	<head>
-		<meta charset="UTF-8">
-		<title>Phaser Template</title>
-		<link rel="stylesheet" href="styles/main.css">
-
-		<link rel="manifest" href="manifest.json">
-		<script src="assets/js/gyro.min.js"></script>
-
-		<script>
-			if (navigator.serviceWorker && false) {
-				navigator.serviceWorker.register('service-worker.js')
-					.then(function () {
-						console.log('service worker installed');
-					})
-					.catch(function (err) {
-						console.log('Error', err);
-					});
-			}
-		</script>
-
-	</head>
-
-	<body>
-	<script type="text/javascript" src="./js/app.974b6665121298a5cc38.js"></script><script type="text/javascript" src="./js/vendor.974b6665121298a5cc38.js"></script></body>
-
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bubble Blaster · Arcade demo</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #101725; color: #eef4fa; font: 16px/1.5 system-ui, sans-serif }
+    main { max-width: 720px; margin: auto; padding: 18px }
+    h1 { margin: 0 }
+    p { margin: 6px 0 12px; color: #bdd0e6 }
+    nav, .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 12px 0 }
+    a { color: #acd7ff }
+    button { font: inherit; border: 0; border-radius: 7px; padding: 8px 14px; cursor: pointer; touch-action: manipulation; background: #acd7ff; color: #101725 }
+    #arena { width: min(100%, 54vh); aspect-ratio: 4 / 5; margin: auto; border-radius: 10px; overflow: hidden; background: #17263b }
+    canvas { display: block; touch-action: none }
+    .controls { justify-content: center }
+    .controls button { min-width: 72px; min-height: 44px }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Bubble Blaster</h1>
+    <p>Hit the bubbles as they fall and split. Use ← and → to move, and Space to fire. On touch screens use the buttons below the game.</p>
+    <div id="arena" aria-label="Arcade playfield"></div>
+    <div class="controls" aria-label="Game controls">
+      <button type="button" id="left">← Left</button>
+      <button type="button" id="fire">Fire</button>
+      <button type="button" id="right">Right →</button>
+    </div>
+    <nav aria-label="Demo">
+      <button type="button" onclick="location.reload()">Restart</button>
+      <a href="https://github.com/Dmitry-Kucher/js-sb">Source on GitHub</a>
+      <a href="https://lenpro.ru/en/#game-demos">Portfolio</a>
+    </nav>
+  </main>
+<script type="text/javascript" src="./js/app.50f7da65944e041bf6c1.js"></script><script type="text/javascript" src="./js/vendor.50f7da65944e041bf6c1.js"></script></body>
 </html>
