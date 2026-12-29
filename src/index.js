@@ -28,4 +28,4 @@ const { width } = PHYSICAL_PROPERTIES.world.dimensions;
 const { height } = PHYSICAL_PROPERTIES.world.dimensions;
 
 // eslint-disable-next-line no-new
-new Game(width, height, Phaser.AUTO);
+new Game(width, height, Phaser.AUTO, 'arena');

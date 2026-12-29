@@ -4,6 +4,7 @@ class GameOver extends Phaser.State {
   create() {
     const style = {
       align: 'center',
+      fill: '#eef4fa',
     };
 
     const text = this.game.add.text(
@@ -14,11 +15,11 @@ class GameOver extends Phaser.State {
     );
 
     text.anchor.set(0.5);
-    this.game.input.onDown.add(this.restartGame, this);
+    this.game.input.onDown.addOnce(this.restartGame, this);
   }
 
   restartGame() {
-    this.game.state.start('Main');
+    window.location.reload();
   }
 }
 
